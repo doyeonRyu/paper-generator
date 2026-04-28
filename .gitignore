@@ -1,0 +1,13 @@
+.codex
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
